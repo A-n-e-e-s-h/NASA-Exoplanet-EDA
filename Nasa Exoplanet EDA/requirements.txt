@@ -1,0 +1,8 @@
+pandas==2.2.3
+numpy==2.3.5
+matplotlib==3.10.8
+seaborn==0.13.2
+scipy==1.17.0
+ipython==9.14.0
+ipykernel==7.2.0
+notebook==7.5.3

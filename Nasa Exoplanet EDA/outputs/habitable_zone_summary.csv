@@ -1,0 +1,3 @@
+habitable_zone_flag,records,temp_n,median_temp_k,radius_n,median_radius,temperature_coverage_pct
+False,5747,4184,870.0,5698,2.892,72.8032
+True,403,403,336.0,402,2.472,100.0

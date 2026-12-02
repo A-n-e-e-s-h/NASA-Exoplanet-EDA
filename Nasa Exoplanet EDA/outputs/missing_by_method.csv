@@ -1,0 +1,12 @@
+discovery_method,planet_mass_earth,planet_radius_earth,equilibrium_temp_k,orbital_period_days
+Transit,0.5092,0.0221,4.8262,0.0
+Radial Velocity,0.0846,3.1303,82.9949,0.0
+Microlensing,0.0,0.0,98.1818,95.6364
+Imaging,3.1915,4.2553,36.1702,73.4043
+Transit Timing Variations,2.5641,2.5641,46.1538,0.0
+Eclipse Timing Variations,0.0,11.7647,100.0,0.0
+Orbital Brightness Modulation,33.3333,33.3333,88.8889,0.0
+Pulsar Timing,0.0,25.0,100.0,12.5
+Astrometry,0.0,0.0,100.0,0.0
+Pulsation Timing Variations,0.0,0.0,100.0,0.0
+Disk Kinematics,0.0,0.0,100.0,100.0
