@@ -1,0 +1,5 @@
+,matching_records
+AND: mass > 1 and radius > 1,5829
+OR: Transit or Radial Velocity,5699
+NOT: non-Transit,1633
+"Combined: recent, nearby, flagged",84
